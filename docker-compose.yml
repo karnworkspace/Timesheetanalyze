@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  timesheet-dashboard:
+    build: .
+    container_name: sena-timesheet-dashboard
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    volumes:
+      # Mount folder สำหรับเก็บไฟล์ Timesheet (ถ้าต้องการ)
+      - ./data:/app/data
+    environment:
+      - TZ=Asia/Bangkok
+    networks:
+      - sena-network
+
+networks:
+  sena-network:
+    driver: bridge

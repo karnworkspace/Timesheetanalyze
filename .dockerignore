@@ -1,0 +1,34 @@
+# ไฟล์ที่ไม่ต้องการใน Docker image
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (ไม่จำเป็นใน production)
+*.md
+!how-to-use.md
+
+# Data folders (ถ้าไม่ต้องการ)
+data/
+*.csv
+*.xlsx
